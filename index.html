@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>SF INFRACON | Building Tomorrow | Your Trusted Partner in Construction &amp; MEP</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/images/logo/sf-logo.webp">
+
+  <!-- Inter & Caveat Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            handwriting: ['Caveat', 'cursive'],
+          },
+          colors: {
+            brand: {
+              navy: '#0B2545',
+              'navy-dark': '#06172E',
+              orange: '#FF6B00',
+              'orange-hover': '#E05E00',
+              blue: '#1D4ED8',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-[#FF6B00] selection:text-white overflow-x-hidden">
+
+  <!-- ================= FIXED NAVBAR WRAPPER ================= -->
+  <div id="stickyHeader" class="sticky top-0 z-50 shadow-sm bg-white">
+    
+    <!-- Top Navy Utility Bar -->
+    <div class="bg-[#0B2545] text-white text-[10.5px] sm:text-[11px] py-1.5 px-3 sm:px-4 border-b border-white/10">
+      <div class="max-w-7xl mx-auto flex justify-between items-center gap-2">
+        
+        <!-- Left: Quick Contact Points -->
+        <div class="flex items-center gap-3 sm:gap-5 overflow-x-auto no-scrollbar">
+          <div class="hidden md:flex items-center gap-1.5 text-slate-200 shrink-0">
+            <svg class="w-3.5 h-3.5 text-brand-orange shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span class="font-medium">Building a Better Tomorrow</span>
+          </div>
+          
+          <a href="mailto:info@sfinfracon.com" class="flex items-center gap-1 text-slate-200 hover:text-brand-orange transition-colors shrink-0">
+            <svg class="w-3.5 h-3.5 text-brand-orange shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span class="truncate max-w-[130px] sm:max-w-none">info@sfinfracon.com</span>
+          </a>
+          
+          <a href="tel:+919876543210" class="flex items-center gap-1 text-slate-200 hover:text-brand-orange transition-colors shrink-0">
+            <svg class="w-3.5 h-3.5 text-brand-orange shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="font-medium whitespace-nowrap">+91 98765 43210</span>
+          </a>
+        </div>
+
+        <!-- Right: Social Circle Links -->
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-white/10 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-colors">
+            <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-white/10 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-colors">
+            <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-current" viewBox="0 0 24 24"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-white/10 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-colors">
+            <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-none stroke-current" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-white/10 hover:bg-brand-orange hover:text-white flex items-center justify-center transition-colors">
+            <svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-gray-100 sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-14 sm:h-18 lg:h-20">
+          
+          <!-- Left: Logo & Service Badges -->
+          <div class="flex items-center gap-1.5 sm:gap-4 shrink-0">
+            <!-- 1. SF INFRACON Main Logo -->
+            <a href="#home" class="flex items-center shrink-0">
+              <img src="assets/images/logo/sf-logo.webp" alt="SF INFRACON Logo" class="h-6 sm:h-10 lg:h-12 w-auto object-contain">
+            </a>
+
+            <!-- Divider -->
+            <div class="h-5 sm:h-9 w-[1px] bg-gray-200"></div>
+
+            <!-- 2. Civil Works (Visible on all screens) -->
+            <div class="flex items-center gap-1 sm:gap-2.5 shrink-0">
+              <div class="w-6 h-6 sm:w-8 sm:h-8 rounded-md sm:rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center text-brand-navy shrink-0">
+                <i data-lucide="building-2" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-navy"></i>
+              </div>
+              <div class="h-4 sm:h-6 w-[1px] bg-gray-200"></div>
+              <span class="text-[7.5px] sm:text-[9.5px] font-black leading-tight tracking-wider text-brand-navy uppercase">
+                CIVIL<br>WORKS
+              </span>
+            </div>
+
+            <!-- Divider -->
+            <div class="h-5 sm:h-9 w-[1px] bg-gray-200"></div>
+
+            <!-- 3. MEP Services (Visible on all screens) -->
+            <div class="flex items-center gap-1 sm:gap-2.5 shrink-0">
+              <div class="w-6 h-6 sm:w-8 sm:h-8 rounded-md sm:rounded-lg bg-slate-50 border border-slate-100 flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 100 100" fill="#0B2545" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Mini Building -->
+                  <path d="M12 40 C12 37 14 36 17 36 L24 36 L24 80 L12 80 Z"/>
+                  <circle cx="15.5" cy="45" r="1.5" fill="white"/>
+                  <circle cx="19.5" cy="45" r="1.5" fill="white"/>
+                  <circle cx="15.5" cy="52" r="1.5" fill="white"/>
+                  <circle cx="19.5" cy="52" r="1.5" fill="white"/>
+                  <circle cx="15.5" cy="59" r="1.5" fill="white"/>
+                  <circle cx="19.5" cy="59" r="1.5" fill="white"/>
+                  <circle cx="15.5" cy="66" r="1.5" fill="white"/>
+                  <circle cx="19.5" cy="66" r="1.5" fill="white"/>
+
+                  <!-- Structural Skeleton Framework -->
+                  <path d="M43 14 L28 42 L28 80 L44 80 L44 42 Z" fill="#0B2545"/>
+                  <path d="M43 14 L68 28 L68 80 L52 80 L52 28 Z" fill="#0B2545"/>
+
+                  <!-- Cutout Openings -->
+                  <polygon points="32,45 42,42 42,52 32,58" fill="white"/>
+                  <polygon points="32,62 42,56 42,66 32,74" fill="white"/>
+                  <polygon points="45,41 64,29 64,38 45,51" fill="white"/>
+                  <polygon points="45,55 64,42 64,52 45,66" fill="white"/>
+                  <polygon points="45,70 64,56 64,66 45,80" fill="white"/>
+                  <polygon points="34,36 43,18 43,26 34,42" fill="white"/>
+
+                  <!-- Base Foundation Slab -->
+                  <path d="M12 79 L75 79 L75 83 L12 83 Z" fill="#0B2545"/>
+
+                  <!-- MEP Orange Gear Core -->
+                  <g transform="translate(68, 58)">
+                    <path d="M-5,-19 L5,-19 L6,-14 L12,-12 L16,-16 L23,-9 L19,-5 L21,2 L26,4 L25,14 L20,15 L17,21 L20,27 L13,32 L8,28 L2,30 L-1,35 L-9,33 L-10,28 L-16,25 L-21,29 L-27,22 L-23,17 L-25,10 L-30,8 L-29,-2 L-24,-4 L-22,-10 L-26,-16 L-19,-22 L-14,-18 L-8,-20 Z" fill="#FF6B00"/>
+                    <circle cx="-2" cy="7" r="8" fill="white"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="h-4 sm:h-6 w-[1px] bg-gray-200"></div>
+              <span class="text-[7.5px] sm:text-[9.5px] font-black leading-tight tracking-wider text-brand-navy uppercase">
+                MEP<br>SERVICES
+              </span>
+            </div>
+          </div>
+
+          <!-- Desktop Navigation Links -->
+          <nav class="hidden lg:flex items-center gap-5 xl:gap-6 text-xs font-semibold text-slate-700">
+            <a href="#home" class="hover:text-brand-orange transition-colors">Home</a>
+            <a href="#about" class="hover:text-brand-orange transition-colors">About Us</a>
+            <a href="#services" class="hover:text-brand-orange transition-colors">Services</a>
+            <a href="#projects" class="hover:text-brand-orange transition-colors">Projects</a>
+            <a href="#process" class="hover:text-brand-orange transition-colors">Process</a>
+            <a href="#leadership" class="hover:text-brand-orange transition-colors">Our Team</a>
+            <a href="#contact" class="hover:text-brand-orange transition-colors">Contact</a>
+          </nav>
+
+          <!-- Right Action: Always-Visible Quote Button + Hamburger Toggle -->
+          <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            <a href="#contact" class="inline-flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-5 py-1.5 sm:py-2 bg-brand-orange hover:bg-brand-orange-hover text-white text-[10px] sm:text-xs font-bold uppercase rounded-full shadow-md shadow-brand-orange/20 transition-transform active:scale-95 shrink-0">
+              <span class="whitespace-nowrap">Get a Quote</span>
+              <svg class="w-3 h-3 sm:w-3.5 sm:h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </a>
+
+            <!-- Hamburger Button for Mobile Drawer -->
+            <button id="mobileMenuBtn" aria-label="Toggle Menu" class="lg:hidden p-1.5 sm:p-2 rounded-lg text-brand-navy hover:text-brand-orange hover:bg-slate-100 transition-colors cursor-pointer shrink-0">
+              <svg id="menuIcon" class="w-5 h-5 sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="6" x2="20" y2="6"></line>
+                <line x1="4" y1="18" x2="20" y2="18"></line>
+              </svg>
+              <svg id="closeIcon" class="w-5 h-5 sm:w-6 sm:h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileMenu" class="max-h-0 opacity-0 overflow-hidden lg:hidden border-t border-gray-100 bg-white transition-all duration-300 ease-in-out">
+        <div class="px-4 py-3 space-y-1">
+          <a href="#home" class="mobile-link block px-3 py-2 text-sm font-semibold text-brand-navy hover:text-brand-orange rounded-lg">Home</a>
+          <a href="#about" class="mobile-link block px-3 py-2 text-sm font-semibold text-brand-navy hover:text-brand-orange rounded-lg">About Us</a>
+          <a href="#services" class="mobile-link block px-3 py-2 text-sm font-semibold text-brand-navy hover:text-brand-orange rounded-lg">Services</a>
+          <a href="#projects" class="mobile-link block px-3 py-2 text-sm font-semibold text-brand-navy hover:text-brand-orange rounded-lg">Projects</a>
+          <a href="#process" class="mobile-link block px-3 py-2 text-sm font-semibold text-brand-navy hover:text-brand-orange rounded-lg">Process</a>
+          <a href="#leadership" class="mobile-link block px-3 py-2 text-sm font-semibold text-brand-navy hover:text-brand-orange rounded-lg">Our Team</a>
+          <a href="#contact" class="mobile-link block px-3 py-2 text-sm font-semibold text-brand-navy hover:text-brand-orange rounded-lg">Contact</a>
+        </div>
+      </div>
+    </header>
+  </div>
+  <!-- ================= END FIXED NAVBAR WRAPPER ================= -->
+
+  <!-- ================= 3. HERO SECTION ================= -->
+  <!-- ================= 3. HERO SECTION ================= -->
+  <section id="home" class="relative bg-white overflow-hidden py-10 sm:py-14 lg:py-16 min-h-[440px] lg:min-h-[480px] flex items-center">
+    
+    <!-- Full-bleed background panoramic image -->
+    <div class="absolute inset-0 pointer-events-none select-none z-0">
+      <img 
+        src="hero-panoramic.png" 
+        alt="SF INFRACON Panoramic Architecture and Crane Construction" 
+        class="w-full h-full object-cover object-center"
+        onerror="this.src='assets/images/hero/hero-building.webp'"
+      />
+      <!-- Responsive gradient overlay -->
+      <div class="absolute inset-0 bg-gradient-to-r from-white via-white/90 sm:via-white/80 to-transparent lg:w-[65%]"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-white/70 via-transparent to-transparent"></div>
+    </div>
+
+    <!-- Floating Handwriting Badge -->
+    <div class="hidden lg:block absolute top-6 right-12 xl:right-16 text-right select-none pointer-events-none z-20">
+      <div class="font-handwriting text-2xl xl:text-3xl text-white drop-shadow-[0_3px_10px_rgba(0,0,0,0.85)] transform -rotate-6 leading-tight">
+        Quality<br>Safety<br>Timely Delivery
+      </div>
+    </div>
+
+    <!-- Foreground Content (Transparent background on mobile & desktop) -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="max-w-xl xl:max-w-2xl bg-transparent p-0">
+        
+        <div class="flex items-center gap-2 text-[10px] sm:text-xs font-extrabold tracking-widest text-slate-700 uppercase mb-2 sm:mb-3 drop-shadow-sm">
+          <span class="w-6 sm:w-8 h-[2px] bg-brand-orange"></span>
+          <span>YOUR TRUSTED PARTNER IN CONSTRUCTION &amp; MEP</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-brand-navy tracking-tight leading-[1.08] mb-3 drop-shadow-sm">
+          BUILDING <span class="text-brand-orange">TOMORROW</span><br>TOGETHER
+        </h1>
+
+        <p class="text-slate-900 text-xs sm:text-sm lg:text-base leading-relaxed mb-6 max-w-lg font-bold drop-shadow-md">
+          S F INFRACON delivers innovative and sustainable construction solutions with excellence in Civil Engineering &amp; Construction and comprehensive MEP Solutions.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+          <a href="#services" class="inline-flex items-center gap-1.5 px-6 sm:px-7 py-2.5 sm:py-3 bg-brand-orange hover:bg-brand-orange-hover text-white text-xs font-black tracking-wider uppercase rounded-full shadow-md shadow-brand-orange/20 smooth-transition hover:scale-105 active:scale-95">
+            <span>Our Services</span>
+            <i data-lucide="chevron-right" class="w-3.5 h-3.5 stroke-[3]"></i>
+          </a>
+          <a href="#projects" class="inline-flex items-center gap-1.5 px-6 sm:px-7 py-2.5 sm:py-3 bg-white border border-brand-navy text-brand-navy hover:bg-slate-50 text-xs font-black tracking-wider uppercase rounded-full shadow-sm smooth-transition hover:scale-105 active:scale-95">
+            <span>View Our Projects</span>
+            <i data-lucide="chevron-right" class="w-3.5 h-3.5 stroke-[3]"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ================= 4. OUR CORE SERVICES BAR (INCLUDED IN ABOUT US) ================= -->
+  <section class="relative z-30 bg-[#F8FAFC] border-y border-slate-200/80 py-4 sm:py-5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x divide-slate-200/90 items-center">
+        
+        <!-- Column 1: Title + Orange Underline Accent -->
+        <div class="py-2.5 sm:py-0 sm:pr-6">
+          <div class="text-[11px] font-black text-brand-navy uppercase tracking-wider leading-none">OUR</div>
+          <div class="text-sm sm:text-base font-black text-brand-navy uppercase tracking-tight mt-0.5">CORE SERVICES</div>
+          <div class="w-7 h-[2.5px] bg-brand-orange rounded-full mt-1.5"></div>
+        </div>
+
+        <!-- Column 2: Civil Engineering & Construction -->
+        <div class="flex items-center gap-3 py-2.5 sm:py-0 sm:px-4 lg:px-6">
+          <div class="w-10 h-10 shrink-0 flex items-center justify-center text-brand-navy">
+            <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 42H42" stroke="#0B2545" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M12 42V18L24 10V42" stroke="#0B2545" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M24 20L36 14V42" stroke="#0B2545" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M16 24H20M16 30H20M16 36H20" stroke="#FF6B00" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M28 22H32M28 28H32M28 34H32" stroke="#0B2545" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M8 14L8 8M8 8L5 11M8 8L11 11" stroke="#FF6B00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-xs sm:text-sm font-bold text-brand-navy leading-tight">Civil Engineering &amp;<br class="hidden xl:inline">Construction</h4>
+            <p class="text-[10.5px] text-slate-500 mt-0.5">From foundation to finish</p>
+          </div>
+        </div>
+
+        <!-- Column 3: MEP Solutions -->
+        <div class="flex items-center gap-3 py-2.5 sm:py-0 sm:px-4 lg:px-6">
+          <div class="w-10 h-10 shrink-0 flex items-center justify-center text-brand-navy">
+            <svg class="w-9 h-9" viewBox="0 0 100 100" fill="#0B2545" xmlns="http://www.w3.org/2000/svg">
+              <!-- Left Mini Building with 3x3 Window Dots -->
+              <path d="M12 40 C12 37 14 36 17 36 L24 36 L24 80 L12 80 Z"/>
+              <!-- Window Dots -->
+              <circle cx="15.5" cy="45" r="1.5" fill="white"/>
+              <circle cx="19.5" cy="45" r="1.5" fill="white"/>
+              <circle cx="15.5" cy="52" r="1.5" fill="white"/>
+              <circle cx="19.5" cy="52" r="1.5" fill="white"/>
+              <circle cx="15.5" cy="59" r="1.5" fill="white"/>
+              <circle cx="19.5" cy="59" r="1.5" fill="white"/>
+              <circle cx="15.5" cy="66" r="1.5" fill="white"/>
+              <circle cx="19.5" cy="66" r="1.5" fill="white"/>
+
+              <!-- Structural 3D Framework / Skeleton Structure -->
+              <!-- Outer Slanted Framing -->
+              <path d="M43 14 L28 42 L28 80 L68 80 L68 28 Z" fill="none"/>
+              <path d="M43 14 L28 42 L28 80 L44 80 L44 42 Z" fill="#0B2545"/>
+              <path d="M43 14 L68 28 L68 80 L52 80 L52 28 Z" fill="#0B2545"/>
+
+              <!-- Inner Diagonal Beams & Cross-Bracing Cutouts -->
+              <polygon points="32,45 42,42 42,52 32,58" fill="white"/>
+              <polygon points="32,62 42,56 42,66 32,74" fill="white"/>
+              
+              <polygon points="45,41 64,29 64,38 45,51" fill="white"/>
+              <polygon points="45,55 64,42 64,52 45,66" fill="white"/>
+              <polygon points="45,70 64,56 64,66 45,80" fill="white"/>
+              <polygon points="34,36 43,18 43,26 34,42" fill="white"/>
+
+              <!-- Solid Floor Slabs -->
+              <path d="M12 79 L75 79 L75 83 L12 83 Z" fill="#0B2545"/>
+
+              <!-- Right Mechanical MEP Cog / Gear -->
+              <g transform="translate(68, 58)">
+                <path d="M-5,-19 L5,-19 L6,-14 L12,-12 L16,-16 L23,-9 L19,-5 L21,2 L26,4 L25,14 L20,15 L17,21 L20,27 L13,32 L8,28 L2,30 L-1,35 L-9,33 L-10,28 L-16,25 L-21,29 L-27,22 L-23,17 L-25,10 L-30,8 L-29,-2 L-24,-4 L-22,-10 L-26,-16 L-19,-22 L-14,-18 L-8,-20 Z" fill="#0B2545"/>
+                <!-- Center Hole of Gear -->
+                <circle cx="-2" cy="7" r="8" fill="white"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-xs sm:text-sm font-bold text-brand-navy leading-tight">MEP Solutions</h4>
+            <p class="text-[10.5px] text-slate-500 mt-0.5">Integrated Mechanical, Electrical &amp; Plumbing System.</p>
+          </div>
+        </div>
+
+        <!-- Column 4: Project Management -->
+        <div class="flex items-center gap-3 py-2.5 sm:py-0 sm:px-4 lg:px-6">
+          <div class="w-10 h-10 shrink-0 flex items-center justify-center">
+            <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="10" width="22" height="30" rx="2" stroke="#0B2545" stroke-width="2.5"/>
+              <path d="M18 6H28V10H18V6Z" fill="#FF6B00" stroke="#0B2545" stroke-width="2"/>
+              <path d="M17 18H27M17 24H25" stroke="#0B2545" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="33" cy="33" r="6" fill="#FFFFFF" stroke="#FF6B00" stroke-width="2.5"/>
+              <path d="M33 30V33L35 35" stroke="#FF6B00" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-xs sm:text-sm font-bold text-brand-navy leading-tight">Project Management</h4>
+            <p class="text-[10.5px] text-slate-500 mt-0.5">On time. On budget.</p>
+          </div>
+        </div>
+
+        <!-- Column 5: Design & Build -->
+        <div class="flex items-center gap-3 py-2.5 sm:py-0 sm:pl-4 lg:pl-6">
+          <div class="w-10 h-10 shrink-0 flex items-center justify-center">
+            <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 36V14C10 14 15 12 24 15C33 12 38 14 38 14V36C38 36 33 34 24 37C15 34 10 36 10 36Z" stroke="#0B2545" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M24 15V37" stroke="#0B2545" stroke-width="2"/>
+              <circle cx="24" cy="18" r="7" fill="#FFFFFF" stroke="#FF6B00" stroke-width="2"/>
+              <path d="M24 14L21 21M24 14L27 21M22 19H26" stroke="#0B2545" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-xs sm:text-sm font-bold text-brand-navy leading-tight">Design &amp; Build</h4>
+            <p class="text-[10.5px] text-slate-500 mt-0.5">Concept to Completion.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- ================= 4. ABOUT SF INFRACON ================= -->
+  <section id="about" class="py-12 sm:py-16 lg:py-20 bg-white border-b border-gray-100 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <!-- LEFT: Diagonal Slanted 3-Image Strip -->
+        <div class="lg:col-span-5 xl:col-span-5">
+          <div class="flex items-stretch gap-1 sm:gap-2 justify-center lg:justify-start">
+
+            <!-- Panel 1: Civil Construction -->
+            <div class="w-1/3 flex flex-col group">
+              <div class="relative h-44 sm:h-56 md:h-64 overflow-hidden rounded-tl-lg bg-slate-100 shadow-sm" style="clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%);">
+                <img 
+                  src="assets/images/about/about-civil.webp" 
+                  alt="Civil Construction" 
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='assets/images/hero/hero-building.webp'"
+                />
+              </div>
+              <div class="bg-[#0B2545] text-white py-2 px-1 text-center font-extrabold text-[8px] sm:text-[9.5px] uppercase tracking-wider shadow-sm mt-[-1px]" style="clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);">
+                CIVIL CONSTRUCTION
+              </div>
+            </div>
+
+            <!-- Panel 2: MEP Systems -->
+            <div class="w-1/3 flex flex-col group">
+              <div class="relative h-44 sm:h-56 md:h-64 overflow-hidden bg-slate-100 shadow-sm" style="clip-path: polygon(16px 0, 100% 0, calc(100% - 16px) 100%, 0 100%);">
+                <img 
+                  src="assets/images/about/about-mep.webp" 
+                  alt="MEP Systems" 
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='about sf infra.jpeg'"
+                / loading="lazy">
+              </div>
+              <div class="bg-[#0B2545] text-white py-2 px-1 text-center font-extrabold text-[8px] sm:text-[9.5px] uppercase tracking-wider shadow-sm mt-[-1px]" style="clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);">
+                MEP SYSTEMS
+              </div>
+            </div>
+
+            <!-- Panel 3: Infrastructure -->
+            <div class="w-1/3 flex flex-col group">
+              <div class="relative h-44 sm:h-56 md:h-64 overflow-hidden rounded-tr-lg bg-slate-100 shadow-sm" style="clip-path: polygon(16px 0, 100% 0, 100% 100%, 0 100%);">
+                <img 
+                  src="assets/images/about/about-infra.webp" 
+                  alt="Infrastructure" 
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='hero-panoramic.png'"
+                / loading="lazy">
+              </div>
+              <div class="bg-[#0B2545] text-white py-2 px-1 text-center font-extrabold text-[8px] sm:text-[9.5px] uppercase tracking-wider shadow-sm mt-[-1px]" style="clip-path: polygon(12px 0, 100% 0, 100% 100%, 0 100%);">
+                INFRASTRUCTURE
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- CENTER: Main Text & Description -->
+        <div class="lg:col-span-4 xl:col-span-4 lg:pl-2">
+          <div class="text-[11px] font-extrabold text-slate-500 tracking-wider uppercase mb-1.5">
+            ABOUT SF INFRACON
+          </div>
+          
+          <h2 class="text-2xl sm:text-3xl font-black text-[#0B2545] tracking-tight leading-tight mb-2.5">
+            Engineering Excellence<br>for a Better Tomorrow
+          </h2>
+
+          <div class="w-10 h-[2.5px] bg-brand-orange rounded-full mb-3.5"></div>
+
+          <p class="text-slate-600 text-xs sm:text-[13px] leading-relaxed mb-6">
+            SF INFRACON is a dynamic and client-focused company specializing in Civil Engineering &amp; Construction and MEP Solutions. We are committed to delivering high-quality, sustainable and cost-effective solutions that create long-term value for our clients.
+          </p>
+
+          <a href="#contact" class="inline-flex items-center gap-1.5 px-6 py-2.5 bg-brand-orange hover:bg-brand-orange-hover text-white text-xs font-bold uppercase tracking-wider rounded-full shadow-md shadow-brand-orange/25 smooth-transition hover:scale-105 active:scale-95">
+            <span>Learn More</span>
+            <i data-lucide="chevron-right" class="w-4 h-4 stroke-[3]"></i>
+          </a>
+        </div>
+
+        <!-- RIGHT: Metric Box -->
+        <div class="lg:col-span-3 xl:col-span-3">
+          <div class="bg-[#F0F6FC] p-5 sm:p-6 rounded-2xl border border-sky-100 space-y-4 sm:space-y-5">
+
+            <!-- Stat 1: 50+ Projects Delivered Across India -->
+            <div>
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 flex items-center justify-center shrink-0">
+                  <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 3L20.5 7.5H26.5V13.5L31 18L26.5 22.5V28.5H20.5L16 33L11.5 28.5H5.5V22.5L1 18L5.5 13.5V7.5H11.5L16 3Z" stroke="#0B2545" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 18L15 21L21 15" stroke="#FF6B00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="text-2xl sm:text-3xl font-black text-[#0B2545] leading-none">50+</div>
+              </div>
+              <div class="mt-2 pl-[54px]">
+                <div class="text-xs sm:text-sm font-bold text-[#0B2545] leading-snug">
+                  Projects Delivered Across India
+                </div>
+                <p class="text-[10.5px] sm:text-[11px] font-medium text-slate-500 mt-0.5 leading-relaxed">
+                  Experience supported by experienced leadership and technical execution capabilities.
+                </p>
+              </div>
+            </div>
+
+            <!-- Stat 2: 50+ Skilled Professionals -->
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
+                  <circle cx="12" cy="11" r="5" stroke="#0B2545" stroke-width="2"/>
+                  <path d="M4 27C4 22 7.5 19 12 19C16.5 19 20 22 20 27" stroke="#0B2545" stroke-width="2" stroke-linecap="round"/>
+                  <circle cx="23" cy="11" r="4" stroke="#FF6B00" stroke-width="2"/>
+                  <path d="M21 19C24 19.5 27 21.5 27 25" stroke="#FF6B00" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-lg sm:text-xl font-black text-[#0B2545] leading-none">50+</div>
+                <div class="text-[10.5px] sm:text-[11px] font-semibold text-slate-500 mt-0.5">Skilled Professionals</div>
+              </div>
+            </div>
+
+            <!-- Stat 3: On Time Project Delivery -->
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
+                  <circle cx="16" cy="16" r="11" stroke="#0B2545" stroke-width="2"/>
+                  <path d="M16 10V16L20 18" stroke="#FF6B00" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M12 2H20" stroke="#0B2545" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm sm:text-base font-black text-[#0B2545] leading-tight">On Time</div>
+                <div class="text-[10.5px] sm:text-[11px] font-semibold text-slate-500">Project Delivery</div>
+              </div>
+            </div>
+
+            <!-- Stat 4: Safety First Always -->
+            <div class="flex items-center gap-3.5">
+              <div class="w-10 h-10 flex items-center justify-center shrink-0">
+                <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
+                  <path d="M16 4L6 8V16C6 22.5 10.3 28.5 16 30C21.7 28.5 26 22.5 26 16V8L16 4Z" stroke="#0B2545" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M16 11V21M11 16H21" stroke="#FF6B00" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm sm:text-base font-black text-[#0B2545] leading-tight">Safety First</div>
+                <div class="text-[10.5px] sm:text-[11px] font-semibold text-slate-500">Always</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!-- ================= VISION & MISSION ================= -->
+      <section class="relative mt-10 sm:mt-16 overflow-hidden rounded-2xl sm:rounded-3xl border border-slate-200/90 bg-white shadow-lg">
+
+        <!-- Natural Architectural Background Image (Sharp & 100% Opacity) -->
+        <div class="pointer-events-none absolute inset-0 z-0">
+          <img 
+            src="assets/images/hero/glass-building.webp" 
+            alt="SF Infracon Architecture" 
+            class="h-full w-full object-cover object-bottom"
+           loading="lazy">
+          <!-- Subtle light wash (keeps glass crisp while guaranteeing text contrast) -->
+          <div class="absolute inset-0 bg-gradient-to-b from-white/70 via-white/30 to-white/70"></div>
+        </div>
+
+        <!-- Main Content Wrapper -->
+        <div class="relative z-10 mx-auto max-w-6xl px-4 py-8 sm:px-8 sm:py-14 lg:py-16">
+
+          <!-- Section Heading -->
+          <div class="mb-8 text-center sm:mb-14">
+            <div class="inline-flex items-center justify-center gap-2.5 sm:gap-3">
+              <span class="h-[2px] w-8 sm:w-12 bg-brand-orange"></span>
+              <span class="text-[11px] sm:text-xs font-black tracking-widest text-brand-navy uppercase">OUR</span>
+              <span class="h-[2px] w-8 sm:w-12 bg-brand-orange"></span>
+            </div>
+
+            <h2 class="mt-1 text-2xl font-black tracking-tight text-brand-navy sm:text-4xl lg:text-5xl drop-shadow-xs">
+              VISION <span class="text-brand-orange">&amp;</span> MISSION
+            </h2>
+
+            <p class="mt-1.5 text-[10px] sm:text-xs font-extrabold tracking-[0.2em] text-slate-600 uppercase">
+              BUILDING A BETTER TOMORROW
+            </p>
+          </div>
+
+          <!-- Cards Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-8 lg:gap-10">
+
+            <!-- Card 1: Vision -->
+            <div class="flex flex-col justify-between rounded-2xl bg-white/95 sm:bg-white/90 p-5 sm:p-7 md:p-8 border border-white/80 shadow-md backdrop-blur-md">
+              <div>
+                <!-- Icon + Title Header -->
+                <div class="mb-4 sm:mb-6 flex items-center gap-3.5">
+                  <div class="flex h-12 w-12 sm:h-14 sm:w-14 shrink-0 items-center justify-center rounded-full bg-brand-navy text-white shadow-sm ring-4 ring-brand-orange/20 border-2 border-brand-orange">
+                    <svg class="h-6 w-6 sm:h-7 sm:w-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+                      <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                      <line x1="12" y1="2" x2="12" y2="4"/>
+                      <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/>
+                      <line x1="19.07" y1="4.93" x2="17.66" y2="6.34"/>
+                    </svg>
+                  </div>
+
+                  <div>
+                    <span class="block text-[10px] font-black tracking-widest text-slate-400 uppercase">OUR</span>
+                    <h3 class="text-xl sm:text-2xl font-black tracking-tight text-brand-navy uppercase">VISION</h3>
+                  </div>
+                </div>
+
+                <!-- Vision Statement -->
+                <p class="text-xs sm:text-sm md:text-base font-normal leading-relaxed text-slate-800">
+                  To be a <strong class="font-bold text-brand-navy">trusted and preferred partner</strong> in Civil, Infrastructure, MEP and Industrial solutions, recognized for <strong class="font-bold text-brand-navy">quality, innovation, safety and sustainable practices</strong> — building lasting value and shaping a better tomorrow.
+                </p>
+              </div>
+
+              <!-- Accent Underline -->
+              <div class="mt-6 h-1 w-10 bg-brand-orange rounded-full"></div>
+            </div>
+
+            <!-- Card 2: Mission -->
+            <div class="flex flex-col justify-between rounded-2xl bg-white/95 sm:bg-white/90 p-5 sm:p-7 md:p-8 border border-white/80 shadow-md backdrop-blur-md">
+              <div>
+                <!-- Icon + Title Header -->
+                <div class="mb-4 sm:mb-6 flex items-center gap-3.5">
+                  <div class="flex h-12 w-12 sm:h-14 sm:w-14 shrink-0 items-center justify-center rounded-full bg-brand-navy text-white shadow-sm ring-4 ring-brand-orange/20 border-2 border-brand-orange">
+                    <svg class="h-6 w-6 sm:h-7 sm:w-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"/>
+                      <circle cx="12" cy="12" r="6"/>
+                      <circle cx="12" cy="12" r="2" fill="currentColor"/>
+                      <path d="m16 8 4-4"/>
+                    </svg>
+                  </div>
+
+                  <div>
+                    <span class="block text-[10px] font-black tracking-widest text-slate-400 uppercase">OUR</span>
+                    <h3 class="text-xl sm:text-2xl font-black tracking-tight text-brand-navy uppercase">MISSION</h3>
+                  </div>
+                </div>
+
+                <!-- Mission Checklist -->
+                <ul class="space-y-3 text-xs sm:text-sm text-slate-800 leading-snug">
+                  <li class="flex items-start gap-2.5 sm:gap-3">
+                    <div class="mt-0.5 flex h-4 w-4 sm:h-5 sm:w-5 shrink-0 items-center justify-center rounded-full bg-brand-orange text-white shadow-xs">
+                      <svg class="h-2.5 w-2.5 sm:h-3 sm:w-3 stroke-[3]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </div>
+                    <span>Deliver <strong class="font-bold text-brand-navy">high-quality</strong> Civil, MEP, Piping and Infrastructure solutions with <strong class="font-bold text-brand-navy">excellence and reliability</strong>.</span>
+                  </li>
+
+                  <li class="flex items-start gap-2.5 sm:gap-3">
+                    <div class="mt-0.5 flex h-4 w-4 sm:h-5 sm:w-5 shrink-0 items-center justify-center rounded-full bg-brand-orange text-white shadow-xs">
+                      <svg class="h-2.5 w-2.5 sm:h-3 sm:w-3 stroke-[3]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </div>
+                    <span>Maintain the highest standards of <strong class="font-bold text-brand-navy">safety, quality and timely project execution</strong>.</span>
+                  </li>
+
+                  <li class="flex items-start gap-2.5 sm:gap-3">
+                    <div class="mt-0.5 flex h-4 w-4 sm:h-5 sm:w-5 shrink-0 items-center justify-center rounded-full bg-brand-orange text-white shadow-xs">
+                      <svg class="h-2.5 w-2.5 sm:h-3 sm:w-3 stroke-[3]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </div>
+                    <span>Utilize advanced engineering practices and skilled expertise to provide <strong class="font-bold text-brand-navy">cost-effective solutions</strong>.</span>
+                  </li>
+
+                  <li class="flex items-start gap-2.5 sm:gap-3">
+                    <div class="mt-0.5 flex h-4 w-4 sm:h-5 sm:w-5 shrink-0 items-center justify-center rounded-full bg-brand-orange text-white shadow-xs">
+                      <svg class="h-2.5 w-2.5 sm:h-3 sm:w-3 stroke-[3]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </div>
+                    <span>Build long-term relationships through <strong class="font-bold text-brand-navy">trust, transparency and customer satisfaction</strong>.</span>
+                  </li>
+
+                  <li class="flex items-start gap-2.5 sm:gap-3">
+                    <div class="mt-0.5 flex h-4 w-4 sm:h-5 sm:w-5 shrink-0 items-center justify-center rounded-full bg-brand-orange text-white shadow-xs">
+                      <svg class="h-2.5 w-2.5 sm:h-3 sm:w-3 stroke-[3]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </div>
+                    <span>Contribute to sustainable development by creating <strong class="font-bold text-brand-navy">efficient and future-ready infrastructure</strong>.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Accent Underline -->
+              <div class="mt-6 h-1 w-10 bg-brand-orange rounded-full"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Subtle Clean Bottom Accent Bar -->
+        <div class="h-1.5 w-full bg-gradient-to-r from-brand-navy via-brand-orange to-brand-navy"></div>
+
+      </section>
+	
+  </section>
+
+  <!-- ================= 5. OUR SERVICES ================= -->
+  <!-- ================= 5. OUR SERVICES ================= -->
+ <!-- ================= 5. OUR SERVICES ================= -->
+  <section id="services" class="pt-6 sm:pt-10 pb-14 sm:pb-18 lg:py-22 bg-[#F8FAFC] border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
+        <div class="inline-flex items-center gap-2 text-xs font-black tracking-widest text-brand-orange uppercase mb-2">
+          <span class="w-6 h-[2px] bg-brand-orange"></span>
+          <span>OUR SERVICES</span>
+          <span class="w-6 h-[2px] bg-brand-orange"></span>
+        </div>
+        <h2 class="text-xl sm:text-3xl lg:text-4xl font-black text-brand-navy tracking-tight uppercase">
+          COMPREHENSIVE SOLUTIONS FOR A STRONGER TOMORROW
+        </h2>
+        <p class="text-slate-600 text-[11px] sm:text-sm mt-3 leading-relaxed max-w-2xl mx-auto">
+          Delivering integrated civil engineering, turnkey MEP installations, and specialized industrial infrastructure with precision, compliance, and timely execution.
+        </p>
+      </div>
+
+     <!-- Service Showcase Section -->
+      <div class="space-y-4 sm:space-y-6">
+
+        <!-- ================= PRIMARY FEATURED SERVICES (CARDS 01 & 02) ================= -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+
+          <!-- 01: Civil Engineering & Construction -->
+          <div class="bg-white rounded-2xl p-4 sm:p-6 border border-slate-200 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <!-- Project Photo Banner -->
+              <div class="relative w-full h-44 sm:h-52 rounded-xl overflow-hidden mb-4 bg-slate-100">
+                <img 
+                  src="assets/images/services/civil-work.webp" 
+                  alt="Civil Engineering & Construction Work" 
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
+                 loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B2545]/70 via-transparent to-transparent opacity-70 group-hover:opacity-50 transition-opacity"></div>
+                <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded bg-[#0B2545]/90 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs">
+                  Site Execution
+                </span>
+              </div>
+
+              <!-- Header with Icon & Category Tag -->
+              <div class="flex items-center justify-between mb-3">
+                <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] group-hover:text-white transition-colors duration-300 shadow-xs">
+                  <svg class="w-5 h-5 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="16" height="20" x="4" y="2" rx="2" ry="2"/>
+                    <path d="M9 22v-4h6v4"/>
+                    <path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>
+                  </svg>
+                </div>
+                <span class="text-[10px] font-extrabold text-brand-orange uppercase tracking-widest">CORE 01</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-black text-[#0B2545] mb-2 group-hover:text-brand-orange transition-colors leading-snug">
+                Civil Engineering &amp; Construction
+              </h3>
+              <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mb-4">
+                Industrial &amp; Infrastructure Works • PCC &amp; RCC Works • Reinforcement • Foundations • Roads &amp; Pavements • Structural Works
+              </p>
+            </div>
+
+            <a href="#contact" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-3 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="text-sm font-black">→</span>
+            </a>
+          </div>
+
+          <!-- 02: MEP Solutions -->
+          <div class="bg-white rounded-2xl p-4 sm:p-6 border border-slate-200 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <!-- Project Photo Banner -->
+              <div class="relative w-full h-44 sm:h-52 rounded-xl overflow-hidden mb-4 bg-slate-100">
+                <img 
+                  src="assets/images/services/mep-work.webp" 
+                  alt="MEP Engineering & Installations" 
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
+                 loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0B2545]/70 via-transparent to-transparent opacity-70 group-hover:opacity-50 transition-opacity"></div>
+                <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded bg-[#0B2545]/90 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs">
+                  SITE Projects
+                </span>
+              </div>
+
+              <!-- Header with Icon & Category Tag -->
+              <div class="flex items-center justify-between mb-3">
+                <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] transition-colors duration-300 p-2 shadow-xs">
+                  <svg class="w-full h-full" viewBox="0 0 100 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 40 C12 37 14 36 17 36 L24 36 L24 80 L12 80 Z" class="transition-colors group-hover:fill-slate-100"/>
+                    <circle cx="15.5" cy="45" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <circle cx="19.5" cy="45" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <circle cx="15.5" cy="52" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <circle cx="19.5" cy="52" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <circle cx="15.5" cy="59" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <circle cx="19.5" cy="59" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <circle cx="15.5" cy="66" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <circle cx="19.5" cy="66" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <path d="M43 14 L28 42 L28 80 L44 80 L44 42 Z" class="transition-colors group-hover:fill-slate-100"/>
+                    <path d="M43 14 L68 28 L68 80 L52 80 L52 28 Z" class="transition-colors group-hover:fill-slate-100"/>
+                    <polygon points="32,45 42,42 42,52 32,58" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <polygon points="32,62 42,56 42,66 32,74" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <polygon points="45,41 64,29 64,38 45,51" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <polygon points="45,55 64,42 64,52 45,66" fill="white" class="group-hover:fill-[#0B2545] transition-colors"/>
+                    <polygon points="45,70 64,56 64,66 45,80" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <polygon points="34,36 43,18 43,26 34,42" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    <path d="M12 79 L75 79 L75 83 L12 83 Z" class="transition-colors group-hover:fill-slate-100"/>
+                    <g transform="translate(68, 58)">
+                      <path d="M-5,-19 L5,-19 L6,-14 L12,-12 L16,-16 L23,-9 L19,-5 L21,2 L26,4 L25,14 L20,15 L17,21 L20,27 L13,32 L8,28 L2,30 L-1,35 L-9,33 L-10,28 L-16,25 L-21,29 L-27,22 L-23,17 L-25,10 L-30,8 L-29,-2 L-24,-4 L-22,-10 L-26,-16 L-19,-22 L-14,-18 L-8,-20 Z" class="fill-[#FF6B00] group-hover:fill-[#FF7A1A] transition-colors"/>
+                      <circle cx="-2" cy="7" r="8" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
+                    </g>
+                  </svg>
+                </div>
+                <span class="text-[10px] font-extrabold text-brand-orange uppercase tracking-widest">CORE 02</span>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-black text-[#0B2545] mb-2 group-hover:text-brand-orange transition-colors leading-snug">
+                MEP Solutions
+              </h3>
+              <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mb-4">
+                Utility Systems • Fire Fighting • HVAC • Plumbing • Electrical • Complete SITC Solutions
+              </p>
+            </div>
+
+            <a href="#contact" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-3 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="text-sm font-black">→</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- ================= SPECIALIZED SERVICES (CARDS 03 TO 08) ================= -->
+        <!-- Clean, unified 6-card grid with identical heights on all screen sizes -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
+
+          <!-- 03: Design & Build -->
+          <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+                <span class="text-xs font-black text-brand-orange tracking-widest">03</span>
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-0.5 rounded">EPC</span>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] group-hover:text-white transition-all duration-300 mb-3 shadow-xs">
+                <svg class="w-5 h-5 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <h3 class="text-sm sm:text-[15px] font-black text-[#0B2545] mb-1.5 group-hover:text-brand-orange transition-colors">
+                Design &amp; Build
+              </h3>
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mb-4">
+                Concept-to-completion delivery with engineering coordination and constructability focus.
+              </p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-1 text-[11px] font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-2 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="font-black">→</span>
+            </a>
+          </div>
+
+          <!-- 04: Project Management -->
+          <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+                <span class="text-xs font-black text-brand-orange tracking-widest">04</span>
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-0.5 rounded">Supervision</span>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] group-hover:text-white transition-all duration-300 mb-3 shadow-xs">
+                <svg class="w-5 h-5 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="18" x="3" y="4" rx="2"/>
+                  <path d="M3 10h18"/>
+                  <path d="m9 16 2 2 4-4"/>
+                </svg>
+              </div>
+              <h3 class="text-sm sm:text-[15px] font-black text-[#0B2545] mb-1.5 group-hover:text-brand-orange transition-colors">
+                Project Management
+              </h3>
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mb-4">
+                Planning, scheduling, coordination, documentation, quality control and execution management.
+              </p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-1 text-[11px] font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-2 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="font-black">→</span>
+            </a>
+          </div>
+
+          <!-- 05: Industrial Civil Works -->
+          <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+                <span class="text-xs font-black text-brand-orange tracking-widest">05</span>
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-0.5 rounded">Plant Works</span>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] group-hover:text-white transition-all duration-300 mb-3 shadow-xs">
+                <svg class="w-5 h-5 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 20h20"/>
+                  <path d="M5 20V8l7 4V4l7 4v12"/>
+                  <path d="M9 16h2"/>
+                </svg>
+              </div>
+              <h3 class="text-sm sm:text-[15px] font-black text-[#0B2545] mb-1.5 group-hover:text-brand-orange transition-colors">
+                Industrial Civil Works
+              </h3>
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mb-4">
+                Industrial buildings, foundations, utility structures, trenches and associated civil packages.
+              </p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-1 text-[11px] font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-2 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="font-black">→</span>
+            </a>
+          </div>
+
+          <!-- 06: Equipment Foundations -->
+          <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+                <span class="text-xs font-black text-brand-orange tracking-widest">06</span>
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-0.5 rounded">RCC Bases</span>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] group-hover:text-white transition-all duration-300 mb-3 shadow-xs">
+                <svg class="w-5 h-5 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 21h16M7 21v-4h10v4M6 17V7h12v10M4 7h16M8 3h8v4H8z"/>
+                </svg>
+              </div>
+              <h3 class="text-sm sm:text-[15px] font-black text-[#0B2545] mb-1.5 group-hover:text-brand-orange transition-colors">
+                Equipment Foundations
+              </h3>
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mb-4">
+                Engineered foundations and support works for industrial equipment and facilities.
+              </p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-1 text-[11px] font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-2 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="font-black">→</span>
+            </a>
+          </div>
+
+          <!-- 07: Precast Cable Trenches -->
+          <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+                <span class="text-xs font-black text-brand-orange tracking-widest">07</span>
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-0.5 rounded">Utilities</span>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] group-hover:text-white transition-all duration-300 mb-3 shadow-xs">
+                <svg class="w-5 h-5 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16v16H4z"/>
+                  <path d="M4 12h16M12 4v16"/>
+                </svg>
+              </div>
+              <h3 class="text-sm sm:text-[15px] font-black text-[#0B2545] mb-1.5 group-hover:text-brand-orange transition-colors">
+                Precast Cable Trenches
+              </h3>
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mb-4">
+                Cable trench and utility infrastructure packages with planned execution and finishing.
+              </p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-1 text-[11px] font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-2 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="font-black">→</span>
+            </a>
+          </div>
+
+          <!-- 08: Turnkey MEP / Piping -->
+          <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+                <span class="text-xs font-black text-brand-orange tracking-widest">08</span>
+                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wider bg-slate-100 px-2 py-0.5 rounded">Piping</span>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] group-hover:text-white transition-all duration-300 mb-3 shadow-xs">
+                <svg class="w-5 h-5 stroke-current" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 6h16M4 18h16M6 6v12M18 6v12M10 10h4v4h-4z"/>
+                </svg>
+              </div>
+              <h3 class="text-sm sm:text-[15px] font-black text-[#0B2545] mb-1.5 group-hover:text-brand-orange transition-colors">
+                Turnkey MEP / Piping
+              </h3>
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed mb-4">
+                Integrated MEP and piping packages with coordinated installation, testing and commissioning.
+              </p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-1 text-[11px] font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-2 border-t border-slate-100">
+              <span>Explore Service</span>
+              <span class="font-black">→</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 6. SELECTED PROJECT EXPERIENCE ================= -->
+  <section id="projects" class="pt-10 sm:pt-14 lg:pt-16 pb-6 sm:pb-8 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Header & Category Filter Buttons -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 sm:mb-10">
+        
+        <!-- Left Title Block -->
+        <div class="max-w-2xl">
+          <div class="flex items-center gap-2 text-[11px] font-black tracking-widest text-slate-500 uppercase mb-1.5">
+            <span class="w-7 h-[2px] bg-brand-orange"></span>
+            <span>SELECTED PROJECT EXPERIENCE</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0B2545] tracking-tight">
+            Selected Project Experience
+          </h2>
+          <p class="text-slate-600 text-xs sm:text-[13px] mt-2 leading-relaxed">
+            Our selected project experience demonstrates capability in executing specialized civil, industrial, utility, piping and fire protection works while maintaining focus on quality, safety and timely execution.
+          </p>
+        </div>
+
+        <!-- Right Filter Pills -->
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0" id="projectFilterGroup">
+          <button type="button" data-filter="all" class="filter-pill px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-all duration-200 bg-[#0B2545] text-white border border-[#0B2545] shadow-sm cursor-pointer">
+            ALL
+          </button>
+          <button type="button" data-filter="civil" class="filter-pill px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-all duration-200 bg-white text-[#0B2545] border border-gray-300 hover:border-[#0B2545] cursor-pointer">
+            CIVIL &amp; CONSTRUCTION
+          </button>
+          <button type="button" data-filter="mep" class="filter-pill px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-all duration-200 bg-white text-[#0B2545] border border-gray-300 hover:border-[#0B2545] cursor-pointer">
+            MEP
+          </button>
+          <button type="button" data-filter="fire" class="filter-pill px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-all duration-200 bg-white text-[#0B2545] border border-gray-300 hover:border-[#0B2545] cursor-pointer">
+            FIRE PROTECTION
+          </button>
+          <button type="button" data-filter="industrial" class="filter-pill px-4 py-1.5 rounded-full text-[11px] font-bold uppercase tracking-wider transition-all duration-200 bg-white text-[#0B2545] border border-gray-300 hover:border-[#0B2545] cursor-pointer">
+            INDUSTRIAL
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Slider Container with Left & Right Arrows -->
+      <div class="relative px-0 sm:px-5">
+        
+        <!-- Left Navigation Arrow -->
+        <button type="button" id="projectPrevBtn" aria-label="Previous Slide" class="hidden sm:flex absolute -left-1 sm:left-0 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-white border border-gray-200 text-slate-800 shadow-md hover:bg-brand-orange hover:text-white hover:border-brand-orange items-center justify-center transition-all duration-200 active:scale-90 cursor-pointer">
+          <svg class="w-4 h-4 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+
+        <!-- Right Navigation Arrow -->
+        <button type="button" id="projectNextBtn" aria-label="Next Slide" class="hidden sm:flex absolute -right-1 sm:right-0 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-white border border-gray-200 text-slate-800 shadow-md hover:bg-brand-orange hover:text-white hover:border-brand-orange items-center justify-center transition-all duration-200 active:scale-90 cursor-pointer">
+          <svg class="w-4 h-4 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Cards Carousel Row -->
+        <div 
+          id="projectCarousel" 
+          class="flex gap-4 sm:gap-5 overflow-x-auto scroll-smooth snap-x snap-mandatory py-2 px-1 no-scrollbar"
+          style="-webkit-overflow-scrolling: touch; scrollbar-width: none;"
+        >
+
+          <!-- CARD 01: MAHINDRA & MAHINDRA LTD. -->
+          <div data-category="civil industrial mep fire" class="project-card shrink-0 w-[82vw] max-w-[320px] sm:w-[320px] lg:w-[330px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative h-36 sm:h-40 overflow-hidden bg-slate-100">
+                <span class="absolute top-0 left-0 z-10 bg-brand-orange text-white text-[11px] font-black px-3 py-0.5 rounded-br-lg shadow-sm">
+                  01
+                </span>
+                <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#00875A] text-white text-[9.5px] font-extrabold uppercase tracking-wider shadow">
+                  COMPLETED
+                </span>
+                <img 
+                  src="assets/images/projects/project-01.webp" 
+                  alt="Mahindra &amp; Mahindra Ltd." 
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='https://images.unsplash.com/photo-1541888946425-d0fbb186c5f8?auto=format&fit=crop&q=80&w=600'"
+                / loading="lazy">
+              </div>
+
+              <div class="p-4 sm:p-4.5">
+                <h3 class="text-xs sm:text-[13px] font-black text-[#0B2545] tracking-tight uppercase line-clamp-1 mb-2">
+                  MAHINDRA &amp; MAHINDRA LTD.
+                </h3>
+
+                <div class="space-y-1 text-[11px] text-slate-600 mb-3 leading-tight">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-[#0B2545] shrink-0"></i>
+                    <span class="truncate">Chakan, Maharashtra</span>
+                  </div>
+                  <div class="flex items-start gap-1.5">
+                    <i data-lucide="user" class="w-3 h-3 text-[#0B2545] shrink-0 mt-0.5"></i>
+                    <span class="truncate">Client: Fluidline Engineers &amp; Fabricators</span>
+                  </div>
+                </div>
+
+                <div class="border-t border-gray-100 pt-2.5">
+                  <span class="text-[11px] font-bold text-slate-800 block mb-1">Scope of Work:</span>
+                  <ul class="space-y-0.5 text-[11px] text-slate-600 leading-snug">
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Civil pedestal casting</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Utility &amp; cable trench installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Utility system works</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Chiller piping installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>ETP pump room &amp; fire services</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 02: LEAR CORPORATION INDIA -->
+          <div data-category="civil fire industrial" class="project-card shrink-0 w-[82vw] max-w-[320px] sm:w-[320px] lg:w-[330px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative h-36 sm:h-40 overflow-hidden bg-slate-100">
+                <span class="absolute top-0 left-0 z-10 bg-brand-orange text-white text-[11px] font-black px-3 py-0.5 rounded-br-lg shadow-sm">
+                  02
+                </span>
+                <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#00875A] text-white text-[9.5px] font-extrabold uppercase tracking-wider shadow">
+                  COMPLETED
+                </span>
+                <img 
+                  src="assets/images/projects/project-02.webp" 
+                  alt="Lear Corporation India" 
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&q=80&w=600'"
+                / loading="lazy">
+              </div>
+
+              <div class="p-4 sm:p-4.5">
+                <h3 class="text-xs sm:text-[13px] font-black text-[#0B2545] tracking-tight uppercase line-clamp-1 mb-2">
+                  LEAR CORPORATION INDIA
+                </h3>
+
+                <div class="space-y-1 text-[11px] text-slate-600 mb-3 leading-tight">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-[#0B2545] shrink-0"></i>
+                    <span class="truncate">Bhosari, Pune, Maharashtra</span>
+                  </div>
+                  <div class="flex items-start gap-1.5">
+                    <i data-lucide="user" class="w-3 h-3 text-[#0B2545] shrink-0 mt-0.5"></i>
+                    <span class="truncate">Client: Lear Corporation India</span>
+                  </div>
+                </div>
+
+                <div class="border-t border-gray-100 pt-2.5">
+                  <span class="text-[11px] font-bold text-slate-800 block mb-1">Scope of Work:</span>
+                  <ul class="space-y-0.5 text-[11px] text-slate-600 leading-snug">
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Road crossing excavation &amp; PCC</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Fire-fighting pipeline laying</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>RCC concrete works</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Fire sprinkler installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Store &amp; scrap room fire safety</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 03: RELIANCE CONSUMER PRODUCTS LTD. -->
+          <div data-category="civil industrial mep" class="project-card shrink-0 w-[82vw] max-w-[320px] sm:w-[320px] lg:w-[330px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative h-36 sm:h-40 overflow-hidden bg-slate-100">
+                <span class="absolute top-0 left-0 z-10 bg-brand-orange text-white text-[11px] font-black px-3 py-0.5 rounded-br-lg shadow-sm">
+                  03
+                </span>
+                <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#00875A] text-white text-[9.5px] font-extrabold uppercase tracking-wider shadow">
+                  COMPLETED
+                </span>
+                <img 
+                  src="assets/images/projects/project-03.webp" 
+                  alt="Reliance Consumer Products Ltd." 
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=600'"
+                / loading="lazy">
+              </div>
+
+              <div class="p-4 sm:p-4.5">
+                <h3 class="text-xs sm:text-[13px] font-black text-[#0B2545] tracking-tight uppercase line-clamp-1 mb-2">
+                  RELIANCE CONSUMER PRODUCTS LTD.
+                </h3>
+
+                <div class="space-y-1 text-[11px] text-slate-600 mb-3 leading-tight">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-[#0B2545] shrink-0"></i>
+                    <span class="truncate">Nandur, Pune, Maharashtra</span>
+                  </div>
+                  <div class="flex items-start gap-1.5">
+                    <i data-lucide="user" class="w-3 h-3 text-[#0B2545] shrink-0 mt-0.5"></i>
+                    <span class="truncate">Client: Antelec Private Limited</span>
+                  </div>
+                </div>
+
+                <div class="border-t border-gray-100 pt-2.5">
+                  <span class="text-[11px] font-bold text-slate-800 block mb-1">Scope of Work:</span>
+                  <ul class="space-y-0.5 text-[11px] text-slate-600 leading-snug">
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Civil excavation &amp; Precast U-drain</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>STP pipeline laying</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Electrical power cable laying</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>PCC &amp; RCC works</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Complete finishing works</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 04: NUVOCO READY MIX CONCRETE PLANT -->
+          <div data-category="civil industrial" class="project-card shrink-0 w-[82vw] max-w-[320px] sm:w-[320px] lg:w-[330px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative h-36 sm:h-40 overflow-hidden bg-slate-100">
+                <span class="absolute top-0 left-0 z-10 bg-brand-orange text-white text-[11px] font-black px-3 py-0.5 rounded-br-lg shadow-sm">
+                  04
+                </span>
+                <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#00875A] text-white text-[9.5px] font-extrabold uppercase tracking-wider shadow">
+                  COMPLETED
+                </span>
+                <img 
+                  src="assets/images/projects/project-04.webp" 
+                  alt="Nuvoco Ready Mix Concrete Plant" 
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='https://images.unsplash.com/photo-1590486803833-1c5dc8ddd4c8?auto=format&fit=crop&q=80&w=600'"
+                / loading="lazy">
+              </div>
+
+              <div class="p-4 sm:p-4.5">
+                <h3 class="text-xs sm:text-[13px] font-black text-[#0B2545] tracking-tight uppercase line-clamp-1 mb-2">
+                  NUVOCO READY MIX CONCRETE PLANT
+                </h3>
+
+                <div class="space-y-1 text-[11px] text-slate-600 mb-3 leading-tight">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-[#0B2545] shrink-0"></i>
+                    <span class="truncate">Surat, Gujarat</span>
+                  </div>
+                  <div class="flex items-start gap-1.5">
+                    <i data-lucide="user" class="w-3 h-3 text-[#0B2545] shrink-0 mt-0.5"></i>
+                    <span class="truncate">Client: PSM Projects Pvt. Ltd.</span>
+                  </div>
+                </div>
+
+                <div class="border-t border-gray-100 pt-2.5">
+                  <span class="text-[11px] font-bold text-slate-800 block mb-1">Scope of Work:</span>
+                  <ul class="space-y-0.5 text-[11px] text-slate-600 leading-snug">
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>RCC pedestal casting</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Pipe support foundation works</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Batching plant alignment civil works</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 05: CAPGEMINI -->
+          <div data-category="fire mep" class="project-card shrink-0 w-[82vw] max-w-[320px] sm:w-[320px] lg:w-[330px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative h-36 sm:h-40 overflow-hidden bg-slate-100">
+                <span class="absolute top-0 left-0 z-10 bg-brand-orange text-white text-[11px] font-black px-3 py-0.5 rounded-br-lg shadow-sm">
+                  05
+                </span>
+                <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#00875A] text-white text-[9.5px] font-extrabold uppercase tracking-wider shadow">
+                  COMPLETED
+                </span>
+                <img 
+                  src="assets/images/projects/project-05.webp" 
+                  alt="Capgemini" 
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600'"
+                / loading="lazy">
+              </div>
+
+              <div class="p-4 sm:p-4.5">
+                <h3 class="text-xs sm:text-[13px] font-black text-[#0B2545] tracking-tight uppercase line-clamp-1 mb-2">
+                  CAPGEMINI
+                </h3>
+
+                <div class="space-y-1 text-[11px] text-slate-600 mb-3 leading-tight">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-[#0B2545] shrink-0"></i>
+                    <span class="truncate">Hinjewadi, Pune, Maharashtra</span>
+                  </div>
+                  <div class="flex items-start gap-1.5">
+                    <i data-lucide="user" class="w-3 h-3 text-[#0B2545] shrink-0 mt-0.5"></i>
+                    <span class="truncate">Client: Magnum Networks Support</span>
+                  </div>
+                </div>
+
+                <div class="border-t border-gray-100 pt-2.5">
+                  <span class="text-[11px] font-bold text-slate-800 block mb-1">Scope of Work:</span>
+                  <ul class="space-y-0.5 text-[11px] text-slate-600 leading-snug">
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Fire-fighting system installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Associated fire protection works</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Campus line pressure certification</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 06: TATA (TACO) EV COMPONENTS PVT. LTD. -->
+          <div data-category="fire industrial" class="project-card shrink-0 w-[82vw] max-w-[320px] sm:w-[320px] lg:w-[330px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative h-36 sm:h-40 overflow-hidden bg-slate-100">
+                <span class="absolute top-0 left-0 z-10 bg-brand-orange text-white text-[11px] font-black px-3 py-0.5 rounded-br-lg shadow-sm">
+                  06
+                </span>
+                <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#00875A] text-white text-[9.5px] font-extrabold uppercase tracking-wider shadow">
+                  COMPLETED
+                </span>
+                <img 
+                  src="assets/images/projects/project-06.webp" 
+                  alt="Tata (TACO) EV Components" 
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=600'"
+                / loading="lazy">
+              </div>
+
+              <div class="p-4 sm:p-4.5">
+                <h3 class="text-xs sm:text-[13px] font-black text-[#0B2545] tracking-tight uppercase line-clamp-1 mb-2">
+                  TATA (TACO) EV COMPONENTS
+                </h3>
+
+                <div class="space-y-1 text-[11px] text-slate-600 mb-3 leading-tight">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-[#0B2545] shrink-0"></i>
+                    <span class="truncate">Chakan, Maharashtra</span>
+                  </div>
+                  <div class="flex items-start gap-1.5">
+                    <i data-lucide="user" class="w-3 h-3 text-[#0B2545] shrink-0 mt-0.5"></i>
+                    <span class="truncate">Client: Magnum Networks Support</span>
+                  </div>
+                </div>
+
+                <div class="border-t border-gray-100 pt-2.5">
+                  <span class="text-[11px] font-bold text-slate-800 block mb-1">Scope of Work:</span>
+                  <ul class="space-y-0.5 text-[11px] text-slate-600 leading-snug">
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>NOVEC gas suppression installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>VESDA system installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Server room fire protection works</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 07: TATA (TACO) AIRBUS PVT. LTD. -->
+          <div data-category="fire industrial" class="project-card shrink-0 w-[82vw] max-w-[320px] sm:w-[320px] lg:w-[330px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative h-36 sm:h-40 overflow-hidden bg-slate-100">
+                <span class="absolute top-0 left-0 z-10 bg-brand-orange text-white text-[11px] font-black px-3 py-0.5 rounded-br-lg shadow-sm">
+                  07
+                </span>
+                <span class="absolute top-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#00875A] text-white text-[9.5px] font-extrabold uppercase tracking-wider shadow">
+                  COMPLETED
+                </span>
+                <img 
+                  src="assets/images/projects/project-07.webp" 
+                  alt="Tata (TACO) Airbus Pvt. Ltd." 
+                  class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+                  onerror="this.src='https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600'"
+                / loading="lazy">
+              </div>
+
+              <div class="p-4 sm:p-4.5">
+                <h3 class="text-xs sm:text-[13px] font-black text-[#0B2545] tracking-tight uppercase line-clamp-1 mb-2">
+                  TATA (TACO) AIRBUS PVT. LTD.
+                </h3>
+
+                <div class="space-y-1 text-[11px] text-slate-600 mb-3 leading-tight">
+                  <div class="flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3 h-3 text-[#0B2545] shrink-0"></i>
+                    <span class="truncate">Chakan, Maharashtra</span>
+                  </div>
+                  <div class="flex items-start gap-1.5">
+                    <i data-lucide="user" class="w-3 h-3 text-[#0B2545] shrink-0 mt-0.5"></i>
+                    <span class="truncate">Client: Magnum Networks Support</span>
+                  </div>
+                </div>
+
+                <div class="border-t border-gray-100 pt-2.5">
+                  <span class="text-[11px] font-bold text-slate-800 block mb-1">Scope of Work:</span>
+                  <ul class="space-y-0.5 text-[11px] text-slate-600 leading-snug">
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>NOVEC gas suppression installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>VESDA system installation</span></li>
+                    <li class="flex items-start gap-1.5"><span class="text-brand-orange text-[10px]">▸</span><span>Server room fire protection works</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+ <!-- ================= 7. 8-STEP PEDESTAL EXECUTION FLOW ================= -->
+  <section id="process" class="pt-8 sm:pt-10 pb-12 sm:pb-16 lg:pb-20 bg-slate-50 border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-black tracking-widest text-brand-orange uppercase mb-2">
+          <span class="w-6 h-[2px] bg-brand-orange"></span>
+          <span>METHODOLOGY &amp; WORK DISCIPLINE</span>
+          <span class="w-6 h-[2px] bg-brand-orange"></span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-navy tracking-tight uppercase">
+          FIRE PIPE SUPPORT PEDESTAL CASTING WORK
+        </h2>
+        <p class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mt-1">
+          Strong Support | Safe Systems | Long Lasting Infrastructure
+        </p>
+      </div>
+
+      <!-- All 8 Steps in a Single Screen -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5">
+        
+        <!-- Step 01 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-01.webp" 
+                alt="Pedestal Layout & Marking" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">01</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">PEDESTAL LAYOUT &amp; MARKING</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                Accurate marking and layout as per drawing for proper alignment and level.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-02.webp" 
+                alt="Shuttering Work" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">02</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">SHUTTERING WORK</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                Strong and precise shuttering to achieve required shape and finish.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-03.webp" 
+                alt="PCC Work" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">03</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">PCC WORK</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                PCC (Plain Cement Concrete) provided for a strong and stable base.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 04 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-04.webp" 
+                alt="Ring Bar & RCC Work" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">04</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">RING BAR &amp; RCC WORK</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                Ring bar placement and RCC casting for load-bearing strength.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 05 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-05.webp" 
+                alt="Fire Pipe Support Installation" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">05</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">FIRE PIPE SUPPORT INSTALLATION</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                Installation of fire pipe supports on pedestals for stable and safe piping system.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 06 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-06.webp" 
+                alt="Plaster Finishing Work" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">06</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">PLASTER FINISHING WORK</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                Smooth and durable plaster finish for long-lasting protection.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 07 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-07.webp" 
+                alt="Final View" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">07</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">FINAL VIEW</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                Completed fire pipe support pedestals with proper alignment and finish.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 08 -->
+        <div class="bg-white rounded-xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200">
+              <img 
+                src="assets/images/projects/step-08.webp" 
+                alt="Completed Work" 
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+            </div>
+            <div class="flex items-stretch text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-white">
+              <div class="bg-brand-orange px-2.5 sm:px-3 py-1.5 shrink-0 flex items-center justify-center font-bold">08</div>
+              <div class="bg-[#0B2545] px-2 sm:px-2.5 py-1.5 flex-1 truncate flex items-center">COMPLETED WORK</div>
+            </div>
+            <div class="p-2.5 sm:p-3.5">
+              <p class="text-[11px] sm:text-xs text-slate-600 leading-snug">
+                Ready for operation with strong, reliable and safe support system.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- ================= 8. COMPACT CASE STUDY ================= -->
+  <section id="case-study" class="pt-6 sm:pt-8 pb-12 sm:pb-16 bg-white border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Compact Container -->
+      <div class="bg-slate-50/70 rounded-2xl border border-gray-200 shadow-lg overflow-hidden">
+        
+        <!-- Header Strip -->
+        <div class="px-5 py-3 sm:py-3.5 bg-white border-b border-gray-100 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+            <span class="text-[11px] sm:text-xs font-black tracking-widest text-[#0B2545] uppercase">
+              FEATURED PROJECT SPOTLIGHT
+            </span>
+          </div>
+
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0B2545] text-white text-[10px] font-bold uppercase tracking-wider">
+            <span>COMPLETED</span>
+            <svg class="w-3 h-3 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+        </div>
+
+        <!-- Main Body -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 p-5 sm:p-7 items-center">
+          
+          <!-- Left: Compact Main Photo -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-slate-200 border border-gray-200 shadow-sm">
+              <img 
+                src="assets/images/projects/step-01.webp" 
+                alt="Fire Pipe Support Pedestal Casting Work Chakan" 
+                class="w-full h-full object-cover object-center"
+              / loading="lazy">
+              <div class="absolute bottom-2.5 left-2.5 right-2.5 bg-[#0B2545]/95 backdrop-blur-sm text-white px-3 py-1.5 rounded text-[10.5px] font-bold border-l-2 border-brand-orange flex items-center justify-between">
+                <span>Chakan, Maharashtra</span>
+                <span class="text-brand-orange text-[10px] uppercase font-black">Industrial Civil</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Key Summary, Specs & 3 Execution Photos -->
+          <div class="lg:col-span-7 flex flex-col justify-center">
+            
+            <h3 class="text-lg sm:text-xl font-black text-[#0B2545] tracking-tight uppercase leading-snug">
+              Fire Pipe Support Pedestal Casting Work
+            </h3>
+            
+            <p class="text-xs text-slate-500 font-medium mt-1 mb-4">
+              <strong class="text-[#0B2545]">Client:</strong> Fluidline Engineers &amp; Fabricators Pvt. Ltd.
+            </p>
+
+            <!-- 3 Key Execution Stages with Photos -->
+            <div class="mb-4">
+              <span class="text-[10px] font-black uppercase tracking-wider text-slate-400 block mb-2">
+                Core Execution Stages:
+              </span>
+
+              <div class="grid grid-cols-3 gap-2.5">
+                
+                <!-- Stage 1: Shuttering -->
+                <div class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm flex flex-col">
+                  <div class="aspect-video w-full overflow-hidden bg-slate-100">
+                    <img 
+                      src="assets/images/projects/step-02.webp" 
+                      alt="Shuttering" 
+                      class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-300"
+                    / loading="lazy">
+                  </div>
+                  <div class="bg-[#0B2545] text-white py-1 px-1.5 text-center text-[9.5px] font-bold tracking-tight uppercase truncate">
+                    / Shuttering
+                  </div>
+                </div>
+
+                <!-- Stage 2: Ring Bar & RCC -->
+                <div class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm flex flex-col">
+                  <div class="aspect-video w-full overflow-hidden bg-slate-100">
+                    <img 
+                      src="assets/images/projects/step-04.webp" 
+                      alt="Ring Bar &amp; RCC" 
+                      class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-300"
+                    / loading="lazy">
+                  </div>
+                  <div class="bg-[#0B2545] text-white py-1 px-1.5 text-center text-[9.5px] font-bold tracking-tight uppercase truncate">
+                    / Ring Bar &amp; RCC
+                  </div>
+                </div>
+
+                <!-- Stage 3: Plaster Finishing -->
+                <div class="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm flex flex-col">
+                  <div class="aspect-video w-full overflow-hidden bg-slate-100">
+                    <img 
+                      src="assets/images/projects/step-06.webp" 
+                      alt="Plaster Finishing" 
+                      class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-300"
+                    / loading="lazy">
+                  </div>
+                  <div class="bg-[#0B2545] text-white py-1 px-1.5 text-center text-[9.5px] font-bold tracking-tight uppercase truncate">
+                    / Plaster Finishing
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Key Takeaways & Deliverables -->
+            <div class="bg-white rounded-xl p-3 border border-gray-200 space-y-1.5 text-xs text-slate-600">
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-orange shrink-0"></span>
+                <span><strong>Foundation Stability:</strong> Precise PCC base poured to anchor high-load industrial lines.</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-orange shrink-0"></span>
+                <span><strong>Load &amp; Vibration Proof:</strong> Steel ring-bar cages designed for thermal pipe expansion.</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-orange shrink-0"></span>
+                <span><strong>Protective Finish:</strong> Finished with protective plaster coat against weather and surface wear.</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 9. KEY PERSONNEL LEADERSHIP ================= -->
+  <section id="leadership" class="py-12 sm:py-16 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-navy tracking-tight uppercase">KEY PERSONNEL</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">Leadership driving quality execution and client success</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto items-stretch">
+        <!-- Nasir Ahsan -->
+        <div class="bg-slate-50 rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-2/5 relative bg-slate-200 h-56 sm:h-auto shrink-0">
+            <img src="assets/images/team/nasir-ahsan.webp" alt="Nasir Ahsan - Business Head" class="w-full h-full object-cover object-top" loading="lazy">
+          </div>
+          <div class="p-5 sm:w-3/5 flex flex-col justify-center">
+            <div class="inline-block w-fit px-2.5 py-0.5 rounded bg-brand-orange/10 text-brand-orange text-[10px] font-black uppercase tracking-widest mb-1.5">
+              Business Head
+            </div>
+            <h3 class="text-base sm:text-lg font-black text-brand-navy tracking-tight uppercase mb-2">
+              NASIR AHSAN
+            </h3>
+            <div class="space-y-2 text-[11.5px] sm:text-xs text-slate-600 leading-relaxed">
+              <p>
+                <strong class="text-brand-navy font-bold">Expertise &amp; Background:</strong>
+                Engineering Graduate &amp; MBA holder with over a decade of multi-sector leadership experience across leading MNCs.
+              </p>
+              <p>
+                <strong class="text-brand-navy font-bold">Executive Mandate:</strong>
+                Directs end-to-end operations—project acquisition, client alignment, resource optimization, commercial governance, and delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dr. Mohammad Zaid Tai -->
+        <div class="bg-slate-50 rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col sm:flex-row">
+          <div class="sm:w-2/5 relative bg-slate-200 h-56 sm:h-auto shrink-0">
+            <img src="assets/images/team/mohd-zaid-tai.webp" alt="Dr. Mohammad Zaid Tai" class="w-full h-full object-cover object-top" loading="lazy">
+          </div>
+          <div class="p-5 sm:w-3/5 flex flex-col justify-center">
+            <div class="inline-block w-fit px-2.5 py-0.5 rounded bg-brand-orange/10 text-brand-orange text-[10px] font-black uppercase tracking-widest mb-1.5">
+              Promoter &amp; Investor
+            </div>
+            <h3 class="text-base sm:text-lg font-black text-brand-navy tracking-tight uppercase mb-2">
+              DR. MOHAMMAD ZAID TAI
+            </h3>
+            <div class="space-y-2 text-[11.5px] sm:text-xs text-slate-600 leading-relaxed">
+              <p><strong class="text-brand-navy font-bold">Profile:</strong> Promoter and Investor of SF INFRACON.</p>
+              <p><strong class="text-brand-navy font-bold">Scope:</strong> Provides strategic direction and financial backing, supporting long-term vision.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<!-- ================= 10. CONTACT SECTION ================= -->
+  <section id="contact" class="pt-6 sm:pt-8 pb-12 sm:pb-16 bg-slate-50 border-t border-gray-200 scroll-mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+        <div class="inline-flex items-center gap-2 text-xs font-black tracking-widest text-brand-orange uppercase mb-1.5">
+          <span class="w-6 h-[2px] bg-brand-orange"></span>
+          <span>GET IN TOUCH</span>
+          <span class="w-6 h-[2px] bg-brand-orange"></span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-brand-navy tracking-tight uppercase">
+          START YOUR PROJECT WITH US
+        </h2>
+        <p class="text-slate-600 text-xs sm:text-sm mt-2 leading-relaxed max-w-2xl mx-auto">
+          Reach out for inquiries regarding civil engineering, construction, MEP solutions, or industrial turnkey contracting. Our team is ready to assist you.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+        
+        <!-- Left: Contact Information Cards -->
+        <div class="lg:col-span-5 space-y-4">
+          
+          <!-- Office Address Card -->
+          <div class="bg-white rounded-xl p-5 border border-gray-200 shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-slate-100 text-brand-navy flex items-center justify-center shrink-0">
+              <i data-lucide="map-pin" class="w-5 h-5 text-brand-orange"></i>
+            </div>
+            <div>
+              <h3 class="text-[11px] font-black uppercase tracking-wider text-slate-400 mb-0.5">Our Office</h3>
+              <p class="text-xs sm:text-sm font-bold text-brand-navy leading-snug">
+                Leasing office: Sr no 103/1 Sharmgad society Udyamnagar Pimpri-chinchwad, Pune-411018
+              </p>
+            </div>
+          </div>
+
+          <!-- Phone Support Card -->
+          <div class="bg-white rounded-xl p-5 border border-gray-200 shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-slate-100 text-brand-navy flex items-center justify-center shrink-0">
+              <i data-lucide="phone-call" class="w-5 h-5 text-brand-orange"></i>
+            </div>
+            <div>
+              <h3 class="text-[11px] font-black uppercase tracking-wider text-slate-400 mb-0.5">Direct Phone</h3>
+              <p class="text-xs sm:text-sm font-bold text-brand-navy">
+                <a href="tel:+917765004736" class="hover:text-brand-orange transition-colors">+91 7765004736</a>
+              </p>
+              <p class="text-[11px] text-slate-500 mt-0.5">Mon - Sat: 9:00 AM - 6:30 PM</p>
+            </div>
+          </div>
+
+          <!-- Email Support Card -->
+          <div class="bg-white rounded-xl p-5 border border-gray-200 shadow-sm flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-slate-100 text-brand-navy flex items-center justify-center shrink-0">
+              <i data-lucide="mail" class="w-5 h-5 text-brand-orange"></i>
+            </div>
+            <div>
+              <h3 class="text-[11px] font-black uppercase tracking-wider text-slate-400 mb-0.5">Email Address</h3>
+              <p class="text-xs sm:text-sm font-bold text-brand-navy">
+                <a href="mailto:info@sfinfracon.com" class="hover:text-brand-orange transition-colors">info@sfinfracon.com</a>
+              </p>
+              <p class="text-[11px] text-slate-500 mt-0.5">Online support 24/7</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Professional Inquiry Form with Web3Forms -->
+        <div class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-7 border border-gray-200 shadow-lg">
+          
+          <form action="https://api.web3forms.com/submit" method="POST" id="contactForm" class="space-y-4">
+            
+            <!-- Replace with your actual Web3Forms Access Key from web3forms.com -->
+            <input type="hidden" name="apikey" value="75432204-d47e-43ac-a67f-773cd5849f0e">
+            
+            <!-- Custom Subject line in your email inbox -->
+            <input type="hidden" name="subject" value="New Website Inquiry - SF Infracon">
+
+            <!-- Spam Bot Honeypot Protection -->
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="fullName" class="block text-[11px] font-black text-brand-navy uppercase tracking-wider mb-1.5">Full Name *</label>
+                <input type="text" id="fullName" name="name" required class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-xs sm:text-sm transition-all" placeholder="Enter your full name">
+              </div>
+              <div>
+                <label for="email" class="block text-[11px] font-black text-brand-navy uppercase tracking-wider mb-1.5">Email Address *</label>
+                <input type="email" id="email" name="email" required class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-xs sm:text-sm transition-all" placeholder="name@company.com">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="phone" class="block text-[11px] font-black text-brand-navy uppercase tracking-wider mb-1.5">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-xs sm:text-sm transition-all" placeholder="+91 98765 43210">
+              </div>
+              <div>
+                <label for="serviceType" class="block text-[11px] font-black text-brand-navy uppercase tracking-wider mb-1.5">Service Required *</label>
+                <select id="serviceType" name="service" required class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-xs sm:text-sm bg-white transition-all">
+                  <option value="" disabled selected>Select a Service</option>
+                  <option value="Civil Engineering & Construction">Civil Engineering &amp; Construction</option>
+                  <option value="MEP Solutions">MEP Solutions</option>
+                  <option value="Design & Build">Design &amp; Build</option>
+                  <option value="Project Management">Project Management</option>
+                  <option value="Industrial Civil Works">Industrial Civil Works</option>
+                  <option value="Equipment Foundations">Equipment Foundations</option>
+                  <option value="Precast Cable Trenches">Precast Cable Trenches</option>
+                  <option value="Turnkey MEP / Piping">Turnkey MEP / Piping</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message" class="block text-[11px] font-black text-brand-navy uppercase tracking-wider mb-1.5">Project Details / Message *</label>
+              <textarea id="message" name="message" rows="3" required class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-xs sm:text-sm transition-all resize-none" placeholder="Describe your project scope, location, or requirements..."></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="w-full py-3.5 bg-brand-orange hover:bg-brand-orange-hover text-white text-xs font-black uppercase tracking-widest rounded-lg shadow-md shadow-brand-orange/20 transition-transform active:scale-[0.99] cursor-pointer">
+              Send Message
+            </button>
+
+            <!-- Success / Error Notice Box -->
+            <div id="formResult" class="hidden text-center text-xs font-bold p-3 rounded-lg mt-2"></div>
+
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= WEB3FORMS AJAX SUBMISSION SCRIPT ================= -->
+  
+  <!-- ================= 10. FOOTER ================= -->
+  <footer id="contact" class="bg-[#0B2545] text-white pt-12 sm:pt-14 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+        
+        <div class="sm:col-span-2">
+          <img src="assets/images/logo/sf-logo.webp" alt="SF INFRACON" class="h-10 sm:h-12 w-auto object-contain mb-3">
+          <div class="text-xs font-bold text-brand-orange uppercase tracking-wider">BUILDING TOMORROW</div>
+          <div class="text-xs text-slate-300 mt-1 font-semibold">One-stop civil &amp; MEP solutions</div>
+          <p class="text-xs text-slate-300 mt-3 max-w-md leading-relaxed">
+            SF INFRACON delivers innovative and sustainable construction solutions with excellence in Civil Engineering &amp; Construction and comprehensive MEP Solutions.
+          </p>
+        </div>
+
+        <div>
+          <div class="text-xs font-black uppercase tracking-widest text-brand-orange mb-3">Quick Links</div>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><a href="#home" class="hover:text-brand-orange smooth-transition">Home</a></li>
+            <li><a href="#about" class="hover:text-brand-orange smooth-transition">About Us</a></li>
+            <li><a href="#services" class="hover:text-brand-orange smooth-transition">Services</a></li>
+            <li><a href="#projects" class="hover:text-brand-orange smooth-transition">Projects</a></li>
+            <li><a href="#leadership" class="hover:text-brand-orange smooth-transition">Leadership</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="text-xs font-black uppercase tracking-widest text-brand-orange mb-3">Reach Us</div>
+          <p class="text-xs text-slate-300 mb-1"><strong>Phone:</strong> +91 7765004736</p>
+          <p class="text-xs text-slate-300 mb-3"><strong>Email:</strong> info@sfinfracon.com</p>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Leasing office: Sr no 103/1 Sharmgad society Udyamnagar Pimpri-chinchwad, Pune-411018
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-slate-400">
+        <div>&copy; <span id="year"></span> SF INFRACON. All Rights Reserved.</div>
+        <div class="text-slate-300 font-semibold">One-stop civil &amp; MEP solutions</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= UNIFIED JAVASCRIPT CONTROLLER ================= -->
+  
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
