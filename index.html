@@ -766,77 +766,143 @@
           <div class="bg-white rounded-2xl p-4 sm:p-6 border border-slate-200 shadow-sm hover:shadow-xl hover:border-brand-orange/60 transition-all duration-300 flex flex-col justify-between group">
             <div>
               <!-- Project Photo Banner (Original Image Kept) -->
-              <div class="relative w-full h-44 sm:h-52 rounded-xl overflow-hidden mb-4 bg-slate-100">
+              <div class="relative w-full h-44 sm:h-52 rounded-xl overflow-hidden mb-4 bg-slate-100 border-b-4 border-brand-orange">
                 <img 
                   src="assets/images/services/mep-work.webp" 
                   alt="MEP Engineering & Installations" 
                   class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                   loading="lazy">
                 <div class="absolute inset-0 bg-gradient-to-t from-[#0B2545]/70 via-transparent to-transparent opacity-70 group-hover:opacity-50 transition-opacity"></div>
-                <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded bg-[#0B2545]/90 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs">
-                  Complete SITC Solutions
-                </span>
+                <div class="absolute bottom-3 right-3 px-3 py-1.5 rounded-lg bg-[#0B2545]/90 text-white text-right backdrop-blur-xs">
+                  <span class="block text-[10px] font-extrabold tracking-wider uppercase leading-tight">SITE Projects</span>
+                  <span class="block text-[9px] text-slate-200 font-medium tracking-wide uppercase leading-tight">Complete SITC Solutions</span>
+                </div>
               </div>
 
-              <!-- Header with Icon & Category Tag -->
-              <div class="flex items-center justify-between mb-3">
-                <div class="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center text-[#0B2545] group-hover:bg-[#0B2545] transition-colors duration-300 p-2 shadow-xs">
-                  <svg class="w-full h-full" viewBox="0 0 100 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M12 40 C12 37 14 36 17 36 L24 36 L24 80 L12 80 Z" class="transition-colors group-hover:fill-slate-100"/>
-                    <circle cx="15.5" cy="45" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <circle cx="19.5" cy="45" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <circle cx="15.5" cy="52" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <circle cx="19.5" cy="52" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <circle cx="15.5" cy="59" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <circle cx="19.5" cy="59" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <circle cx="15.5" cy="66" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <circle cx="19.5" cy="66" r="1.5" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <path d="M43 14 L28 42 L28 80 L44 80 L44 42 Z" class="transition-colors group-hover:fill-slate-100"/>
-                    <path d="M43 14 L68 28 L68 80 L52 80 L52 28 Z" class="transition-colors group-hover:fill-slate-100"/>
-                    <polygon points="32,45 42,42 42,52 32,58" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <polygon points="32,62 42,56 42,66 32,74" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <polygon points="45,41 64,29 64,38 45,51" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <polygon points="45,55 64,42 64,52 45,66" fill="white" class="group-hover:fill-[#0B2545] transition-colors"/>
-                    <polygon points="45,70 64,56 64,66 45,80" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <polygon points="34,36 43,18 43,26 34,42" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    <path d="M12 79 L75 79 L75 83 L12 83 Z" class="transition-colors group-hover:fill-slate-100"/>
-                    <g transform="translate(68, 58)">
-                      <path d="M-5,-19 L5,-19 L6,-14 L12,-12 L16,-16 L23,-9 L19,-5 L21,2 L26,4 L25,14 L20,15 L17,21 L20,27 L13,32 L8,28 L2,30 L-1,35 L-9,33 L-10,28 L-16,25 L-21,29 L-27,22 L-23,17 L-25,10 L-30,8 L-29,-2 L-24,-4 L-22,-10 L-26,-16 L-19,-22 L-14,-18 L-8,-20 Z" class="fill-[#FF6B00] group-hover:fill-[#FF7A1A] transition-colors"/>
-                      <circle cx="-2" cy="7" r="8" class="fill-white group-hover:fill-[#0B2545] transition-colors"/>
-                    </g>
+              <!-- Header with Icon & Title -->
+              <div class="flex items-start gap-3 mb-4 pb-3 border-b border-slate-100">
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-[#0B2545] flex items-center justify-center text-white p-2 shadow-xs">
+                  <svg class="w-full h-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
                   </svg>
                 </div>
-                <span class="text-[10px] font-extrabold text-brand-orange uppercase tracking-widest">CORE 02</span>
+                <div class="min-w-0">
+                  <span class="block text-[10px] font-extrabold text-brand-orange uppercase tracking-widest leading-none mb-1">CORE 02</span>
+                  <h3 class="text-base sm:text-lg font-black text-[#0B2545] group-hover:text-brand-orange transition-colors leading-tight">
+                    MEP Solutions
+                  </h3>
+                  <p class="text-[11px] text-slate-500 mt-0.5 leading-snug">
+                    Utility Systems • Fire Fighting • HVAC • Plumbing • Electrical
+                  </p>
+                </div>
               </div>
 
-              <h3 class="text-base sm:text-lg font-black text-[#0B2545] mb-2 group-hover:text-brand-orange transition-colors leading-snug">
-                MEP Solutions
-              </h3>
+              <!-- 2-Column Icon Services Grid (Blueprint Match) -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-3 mb-4">
+                <!-- Utility Systems -->
+                <div class="flex items-start gap-2.5">
+                  <div class="w-8 h-8 shrink-0 rounded-lg bg-[#1d6fd6] text-white flex items-center justify-center shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="3"/>
+                      <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-extrabold text-[#0B2545] leading-tight">Utility Systems</h4>
+                    <p class="text-[10px] text-slate-500 leading-snug mt-0.5">Water treatment, compressed air, boiler &amp; utility systems</p>
+                  </div>
+                </div>
 
-              <!-- Compact 5-Service Details List (Same Box Footprint) -->
-              <div class="grid grid-cols-1 gap-1.5 mb-3 text-[11px] sm:text-xs text-slate-600 leading-snug">
-                <p><strong class="text-[#0B2545]">Utility Systems:</strong> Water treatment, compressed air, boiler &amp; utility systems.</p>
-                <p><strong class="text-[#0B2545]">Fire Fighting:</strong> Fire pumps, sprinklers, hydrants &amp; fire protection.</p>
-                <p><strong class="text-[#0B2545]">HVAC:</strong> Heating, ventilation &amp; air conditioning systems.</p>
-                <p><strong class="text-[#0B2545]">Plumbing:</strong> Water supply, drainage, sewage &amp; sanitary systems.</p>
-                <p><strong class="text-[#0B2545]">Electrical:</strong> Power distribution, lighting, control &amp; low voltage.</p>
+                <!-- Fire Fighting Systems -->
+                <div class="flex items-start gap-2.5">
+                  <div class="w-8 h-8 shrink-0 rounded-lg bg-[#e53935] text-white flex items-center justify-center shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-extrabold text-[#0B2545] leading-tight">Fire Fighting Systems</h4>
+                    <p class="text-[10px] text-slate-500 leading-snug mt-0.5">Fire pumps, sprinkler systems, hydrants &amp; fire protection</p>
+                  </div>
+                </div>
+
+                <!-- HVAC -->
+                <div class="flex items-start gap-2.5">
+                  <div class="w-8 h-8 shrink-0 rounded-lg bg-[#00a8b5] text-white flex items-center justify-center shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2.67 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/>
+                      <path d="M12 12c2.67-2 4-4 4-6a4 4 0 0 0-8 0c0 2 1.33 4 4 6Zm0 0c-2.67 2-4 4-4 6a4 4 0 0 0 8 0c0-2-1.33-4-4-6Z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-extrabold text-[#0B2545] leading-tight">HVAC</h4>
+                    <p class="text-[10px] text-slate-500 leading-snug mt-0.5">Heating, ventilation &amp; air conditioning systems</p>
+                  </div>
+                </div>
+
+                <!-- Plumbing -->
+                <div class="flex items-start gap-2.5">
+                  <div class="w-8 h-8 shrink-0 rounded-lg bg-[#6f42c1] text-white flex items-center justify-center shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-extrabold text-[#0B2545] leading-tight">Plumbing</h4>
+                    <p class="text-[10px] text-slate-500 leading-snug mt-0.5">Water supply, drainage, sewage &amp; sanitary systems</p>
+                  </div>
+                </div>
+
+                <!-- Electrical -->
+                <div class="flex items-start gap-2.5 sm:col-span-2">
+                  <div class="w-8 h-8 shrink-0 rounded-lg bg-[#f59e0b] text-white flex items-center justify-center shadow-xs">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-extrabold text-[#0B2545] leading-tight">Electrical</h4>
+                    <p class="text-[10px] text-slate-500 leading-snug mt-0.5">Power distribution, lighting, control systems &amp; low voltage</p>
+                  </div>
+                </div>
               </div>
 
-              <!-- Trust Tags -->
-              <div class="flex flex-wrap gap-1.5 mb-3 text-[10px] font-semibold text-slate-500">
-                <span class="px-2 py-0.5 rounded bg-slate-50 border border-slate-200">Safety First</span>
-                <span class="px-2 py-0.5 rounded bg-slate-50 border border-slate-200">Quality Assurance</span>
-                <span class="px-2 py-0.5 rounded bg-slate-50 border border-slate-200">Experienced Team</span>
-                <span class="px-2 py-0.5 rounded bg-slate-50 border border-slate-200">On Time Delivery</span>
+              <!-- 4 Trust Badges Row -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 py-2.5 border-t border-slate-100 text-[9px] font-bold text-[#0B2545] uppercase tracking-tight">
+                <div class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 text-[#0B2545] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Safety First</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 text-[#0B2545] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Quality Assurance</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 text-[#0B2545] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
+                  <span>Experienced Team</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 text-[#0B2545] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>On Time Delivery</span>
+                </div>
               </div>
             </div>
 
-            <a href="#contact" class="inline-flex items-center justify-between gap-1.5 text-xs font-bold text-brand-orange hover:text-brand-orange-hover tracking-wider uppercase group-hover:translate-x-1 transition-transform pt-3 border-t border-slate-100">
-              <span>Explore Service</span>
-              <span class="text-sm font-black">→</span>
-            </a>
+            <!-- Footer: Orange Button + Tagline -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-100">
+              <a href="#contact" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-brand-orange hover:bg-brand-orange-hover text-white text-[11px] font-bold tracking-wider uppercase transition-colors shadow-xs">
+                <span>Explore Service</span>
+                <span class="text-xs font-black">→</span>
+              </a>
+              <span class="text-[11px] italic text-slate-500">
+                Efficient Systems. Sustainable Future.
+              </span>
+            </div>
           </div>
-        <!-- ================= SPECIALIZED SERVICES (CARDS 03 TO 08) ================= -->
+
+        </div>
+		  <!-- ================= SPECIALIZED SERVICES (CARDS 03 TO 08) ================= -->
         <!-- Clean, unified 6-card grid with identical heights on all screen sizes -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
 
